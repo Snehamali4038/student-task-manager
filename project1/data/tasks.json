@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "task": "Learn Git",
+        "status": "Pending"
+    },
+    {
+        "id": 2,
+        "task": "Practice Commands",
+        "status": "Completed"
+    }
+]

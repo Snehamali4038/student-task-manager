@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    padding: 30px;
+}
+
+h1{
+    color: darkblue;
+}
+
+.container{
+    margin-top: 20px;
+}
+
+input{
+    padding: 10px;
+    width: 250px;
+}
+
+button{
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+ul{
+    margin-top: 20px;
+}

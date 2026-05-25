@@ -1,0 +1,7 @@
+Internship Git Practice Notes
+
+Commands practiced:
+- git init
+- git status
+- git add .
+- git commit
