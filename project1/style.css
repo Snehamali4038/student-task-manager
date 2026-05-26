@@ -28,3 +28,9 @@ button{
 ul{
     margin-top: 20px;
 }
+body{
+   background-color: red;
+}
+h1{
+   color: red;
+}
